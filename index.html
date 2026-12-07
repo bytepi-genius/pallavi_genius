@@ -1,0 +1,246 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A little space dedicated to Pallavee Mourya - a personal digital scrapbook of memories, photographs and moments." />
+  <title>Pallavee Mourya · A Little Space For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ENVELOPE -->
+  <div class="envelope-screen" id="envelopeScreen">
+    <div class="env-bg-orb orb-1"></div>
+    <div class="env-bg-orb orb-2"></div>
+    <div class="env-bg-orb orb-3"></div>
+
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <!-- Glowing light from inside -->
+        <div class="envelope-glow"></div>
+        <div class="envelope-letter">
+          <div class="letter-content">
+            <span class="letter-emoji">💌</span>
+            <h2>A little surprise</h2>
+            <p>for you, Pallavee!</p>
+          </div>
+        </div>
+        <div class="envelope-back"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-seal">
+          <span class="seal-letter">P</span>
+        </div>
+      </div>
+      
+      <button class="open-btn" id="openSurpriseBtn">
+        <span>Open Your Surprise</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+    <!-- MAGICAL FLORAL BACKGROUND LAYER -->
+  <div id="floralBackground" class="floral-background"></div>
+
+  <div class="site-wrapper" id="siteWrapper">
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">Pallavee<span>.</span></a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#hero" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#favorites" class="nav-link">Favorites</a>
+          <a href="#journey" class="nav-link">Journey</a>
+          <a href="#journal" class="nav-link">Journal</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
+      <div class="hero-blob hero-blob-3"></div>
+      <div class="floating-shape float-1">✦</div>
+      <div class="floating-shape float-2">✿</div>
+      <div class="floating-shape float-3">❋</div>
+      <div class="floating-shape float-4">✧</div>
+
+      <div class="hero-container">
+        <div class="hero-text">
+          <span class="hero-tag">A personal scrapbook</span>
+          <div class="welcome-reveal" id="welcomeReveal">
+            <h1 class="hero-title">Welcome to <em>پلاوی's</em> Little World</h1>
+            <p class="hero-subtitle">A place filled with beautiful moments, memories and little things that make life special.</p>
+          </div>
+          <p class="hero-subtitle">
+            Welcome to a little corner of the internet that celebrates you.
+            A collection of memories, photographs, favourite things and
+            moments worth keeping forever.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="btn btn-primary">Explore My World</a>
+            <a href="#about" class="btn btn-ghost">Get To Know Me</a>
+          </div>
+        </div>
+
+        <div class="hero-collage">
+          <div class="collage-item collage-1"><img src="assets/images/hero/image.png" alt="Memory one" loading="lazy" /></div>
+          <div class="collage-item collage-2"><img src="assets/images/hero/hero-2.png" alt="Memory two" loading="lazy" /></div>
+          <div class="collage-item collage-3"><img src="assets/images/hero/hero-3.jpg" alt="Memory three" loading="lazy" /></div>
+          <div class="collage-item collage-4"><img src="assets/images/hero/hero-4.png" alt="Memory four" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-container">
+        <span class="section-tag">01 · About Me</span>
+        <h2 class="section-title">A little bit about <em>me</em>.</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead">
+              I'm Pallavee — someone who finds joy in the small things,
+              collects moments like little treasures, and believes every
+              story deserves to be remembered.
+            </p>
+            <p>
+              This space is a scrapbook of who I am: the people I love,
+              the places I've wandered, the things that make me smile,
+              and the memories I never want to forget.
+            </p>
+          </div>
+          <div class="about-cards">
+            <div class="about-card card-peach"><h4>Interests</h4><p>Fashion · Travel · Music · Storytelling · Quiet mornings</p></div>
+            <div class="about-card card-lavender"><h4>Hobbies</h4><p>Collecting sunsets · Journaling · Exploring cafés · Long walks</p></div>
+            <div class="about-card card-butter"><h4>Favorite Things</h4><p>Warm light · Fresh flowers · Old songs · Handwritten notes</p></div>
+            <div class="about-card card-sage"><h4>Currently</h4><p>Learning something new · Chasing dreams · Being present</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="section-container">
+        <span class="section-tag">02 · Photo Gallery</span>
+        <h2 class="section-title">Moments I've <em>collected</em>.</h2>
+        <div class="gallery-filters" id="galleryFilters">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Portraits">Portraits</button>
+          <button class="filter-btn" data-filter="Friends">Friends</button>
+          <button class="filter-btn" data-filter="Travel">Travel</button>
+          <button class="filter-btn" data-filter="Celebrations">Celebrations</button>
+          <button class="filter-btn" data-filter="Random">Random</button>
+        </div>
+        <div class="masonry" id="galleryGrid"></div>
+        <p class="gallery-empty" id="galleryEmpty" style="display:none;">No photos in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section class="section favorites" id="favorites">
+      <div class="section-container">
+        <span class="section-tag">03 · My Favorites</span>
+        <h2 class="section-title">Things that make me <em>happy</em>.</h2>
+        <div class="fav-grid">
+          <div class="fav-card"><span class="fav-emoji">🎵</span><h4>Music</h4><p>Soft melodies, acoustic evenings, songs that feel like home.</p></div>
+          <div class="fav-card"><span class="fav-emoji">🎬</span><h4>Movies</h4><p>Stories that stay with you long after the credits roll.</p></div>
+          <div class="fav-card"><span class="fav-emoji">🌍</span><h4>Places</h4><p>Mountains, quiet beaches, and any place with a good view.</p></div>
+          <div class="fav-card"><span class="fav-emoji">🍜</span><h4>Food</h4><p>Warm comfort food, homemade meals, and something sweet.</p></div>
+          <div class="fav-card"><span class="fav-emoji">🌿</span><h4>Activities</h4><p>Reading, wandering, taking photos, and doing nothing at all.</p></div>
+          <div class="fav-card"><span class="fav-emoji">💫</span><h4>Little Things</h4><p>Rain on windows, fresh flowers, and inside jokes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey" id="journey">
+      <div class="section-container">
+        <span class="section-tag">04 · Professional Journey</span>
+        <h2 class="section-title">The road so <em>far</em>.</h2>
+        <div class="timeline">
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><span class="timeline-date">TCS</span><h3>Joined Tata Consultancy Services - 2026</h3><p>The beginning of a professional journey full of learning and growth.</p></div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><span class="timeline-date">Role</span><h3>System Administration Engineer - 2026</h3><p>Working with systems, infrastructure and keeping everything running smoothly.</p></div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><span class="timeline-date">Specialization</span><h3>ServiceNow Administration</h3><p>Growing into the ServiceNow platform, administration and configuration.</p></div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><span class="timeline-date">Growth</span><h3>ServiceNow Development</h3><p>Building, customizing and developing on the ServiceNow platform.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="section journal" id="journal">
+      <div class="section-container">
+        <span class="section-tag">05 · Memory Journal</span>
+        <h2 class="section-title">Little <em>chapters</em>.</h2>
+        <div class="journal-grid">
+          <article class="journal-card"><div class="journal-img"><img src="assets/images/random/journal-1.jpg" alt="Memory" loading="lazy" /></div><div class="journal-body"><span class="journal-date">A moment to keep</span><h4>A day worth remembering</h4><p>Some days don't need a special reason to become memories.</p></div></article>
+          <article class="journal-card"><div class="journal-img"><img src="assets/images/random/journal-2.jpg" alt="Memory" loading="lazy" /></div><div class="journal-body"><span class="journal-date">A little chapter</span><h4>Golden hour</h4><p>The kind of evening that makes you pause and just breathe.</p></div></article>
+          <article class="journal-card"><div class="journal-img"><img src="assets/images/random/journal-3.jpg" alt="Memory" loading="lazy" /></div><div class="journal-body"><span class="journal-date">Snapshot</span><h4>With the people I love</h4><p>Laughter, chai, and conversations that never really end.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL NOTE -->
+    <section class="section personal-note">
+      <div class="note-container">
+        <div class="note-card">
+          <span class="note-quote">”</span>
+          <p class="note-text urdu-text">ہر شخص کی ایک کہانی ہوتی ہے، اور یہ چھوٹی سی جگہ آپ کی کہانی کے نام ہے۔ مسکراتے رہیں، بڑھتے رہیں، اور زندگی کے خوبصورت لمحے سمیٹتے رہیں۔</p>
+          <span class="note-sign urdu-sign">— دوستی کے ساتھ</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand"><h3>Pallavee Mourya</h3><p>A little space, made with a lot of heart.</p></div>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/_the_amateur_pm_/" target="_blank" rel="noopener">Instagram</a>
+          <a href="#hero">Back to Top</a>
+        </div>
+        <div class="footer-bottom"><p>Made with <a id = "saif" href="https://kodrix.online">friendship</a> · <span id="year"></span></p></div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
